@@ -1,0 +1,40 @@
+{
+    "name": "Demo",
+    "title": "开发示例程序",
+    "env": [
+        "laravel5",
+        "laravel9",
+        "laravel13"
+    ],
+    "require": [
+        "Vendor"
+    ],
+    "version": "2.7.0",
+    "author": "ModStart",
+    "description": "ModStart开发示例程序",
+    "modstartVersion": ">=6.0.0",
+    "config": {
+        "testText": [
+            [
+                "text",
+                "文字参数"
+            ]
+        ],
+        "testEnable": [
+            [
+                "switch",
+                "功能启用"
+            ]
+        ],
+        "testSelect": [
+            [
+                "select",
+                "下拉选择"
+            ],
+            [
+                "optionType",
+                "Module\\Demo\\Type\\DemoType"
+            ]
+        ]
+    }
+}

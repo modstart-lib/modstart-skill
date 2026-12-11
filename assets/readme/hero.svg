@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">modstart-skill：把 ModStart 的开发约定放进 AI 的上下文</title>
+  <desc id="heroDesc">技能包标题与一句话说明，运行环境为 PHP 5.6 / 7.0 / 8.1 / 8.5 与 Laravel 5.1 / 9 / 13；右侧列出三条摘自仓库文档的真实硬性规则：CLI 三件套缺一项即拒绝、只调用内置实现、禁用 PHP 8 函数。</desc>
+
+  <!-- surface -->
+  <rect width="1200" height="380" rx="26" fill="#F1F3FA"/>
+
+  <!-- identity -->
+  <g id="identity" transform="translate(56 0)"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+    <text x="0" y="88" font-size="18" letter-spacing="1.5" fill="#5159D2"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">MODSTART · AGENT SKILL</text>
+    <text x="-3" y="152" font-size="56" font-weight="700" fill="#14182B">modstart-skill</text>
+    <text x="0" y="206" font-size="22" fill="#4C5266">把 ModStart 的硬性约定放进 AI 的上下文：</text>
+    <text x="0" y="236" font-size="22" fill="#4C5266">模块、控制器、Blade、CLI 与测试都按同一套规则生成。</text>
+    <text x="0" y="282" font-size="18" fill="#6B7189">8 份规范 · 3 个示例模块</text>
+    <text x="0" y="314" font-size="18" fill="#6B7189"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">PHP 5.6 / 7.0 / 8.1 / 8.5 · Laravel 5.1 / 9 / 13</text>
+  </g>
+
+  <!-- proof: three real rules -->
+  <g id="rules"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+    <rect x="688" y="48" width="464" height="284" rx="16" fill="#FFFFFF" stroke="#DDE0F0"/>
+    <text x="712" y="88" font-size="18" fill="#6B7189">规则长这样，一条一条写在 doc/ 里</text>
+
+    <text x="712" y="124" font-size="18" fill="#5159D2"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">doc/cli.md</text>
+    <text x="712" y="150" font-size="20" fill="#14182B">三件套缺一项，接口直接拒绝</text>
+    <line x1="712" y1="168" x2="1128" y2="168" stroke="#E4E7F2"/>
+
+    <text x="712" y="196" font-size="18" fill="#5159D2"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">doc/dependency.md</text>
+    <text x="712" y="222" font-size="20" fill="#14182B">只调内置实现，禁止 use 第三方库</text>
+    <line x1="712" y1="240" x2="1128" y2="240" stroke="#E4E7F2"/>
+
+    <text x="712" y="268" font-size="18" fill="#5159D2"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">doc/php.md</text>
+    <text x="712" y="294" font-size="20" fill="#14182B"><tspan
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace" font-size="19">str_starts_with()</tspan> 这类 PHP 8 函数禁用</text>
+  </g>
+</svg>

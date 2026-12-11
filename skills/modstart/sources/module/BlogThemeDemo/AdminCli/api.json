@@ -1,0 +1,40 @@
+{
+    "module": "BlogThemeDemo",
+    "title": "Blog演示主题",
+    "apis": [
+        {
+            "key": "blog_theme_demo.config",
+            "title": "Blog演示主题 配置",
+            "method": "post",
+            "url": "blog_theme_demo/config",
+            "scope": "blog_theme_demo.write",
+            "permission": "\\Module\\BlogThemeDemo\\Admin\\Controller\\ConfigController@index",
+            "params": [
+                {
+                    "name": "BlogThemeDemo_HeaderBackground",
+                    "type": "string",
+                    "required": false,
+                    "desc": "BlogThemeDemo_HeaderBackground"
+                },
+                {
+                    "name": "BlogThemeDemo_Logo",
+                    "type": "string",
+                    "required": false,
+                    "desc": "BlogThemeDemo_Logo"
+                },
+                {
+                    "name": "BlogThemeDemo_Slogan",
+                    "type": "string",
+                    "required": false,
+                    "desc": "BlogThemeDemo_Slogan"
+                },
+                {
+                    "name": "BlogThemeDemo_Footer",
+                    "type": "string",
+                    "required": false,
+                    "desc": "BlogThemeDemo_Footer"
+                }
+            ]
+        }
+    ]
+}

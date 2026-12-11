@@ -1,0 +1,19 @@
+{
+    "_comment": "@DEMO 主题模块|Config|定义模块依赖（Blog），定义环境兼容性（Laravel 5/9），定义支持平台（PC/Mobile）",
+    "name": "BlogThemeDemo",
+    "title": "Blog演示主题",
+    "env": [
+        "laravel5",
+        "laravel9",
+        "laravel13"
+    ],
+    "require": [
+        "Blog"
+    ],
+    "version": "1.1.0",
+    "author": "ModStart",
+    "description": "提供一个简洁优雅的博客演示主题",
+    "suggest": [],
+    "config": {},
+    "modstartVersion": ">=6.0.0"
+}

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="384" viewBox="0 0 1200 384" role="img" aria-labelledby="flowTitle flowDesc">
+  <title id="flowTitle">一次改动在技能里走的四步</title>
+  <desc id="flowDesc">四步流程：描述需求，读 SKILL.md，按涉及面细读 doc 并在 sources 里找对照，写完用 php -l 与定向测试校验。图下方给出对应命令。</desc>
+
+  <!-- surface -->
+  <rect width="1200" height="384" rx="26" fill="#F1F3FA"/>
+
+  <g id="heading"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+    <text x="56" y="78" font-size="30" font-weight="700" fill="#14182B">一次改动在技能里走的四步</text>
+    <text x="1144" y="78" font-size="18" text-anchor="end" fill="#6B7189"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">SKILL.md → doc/* → sources/*</text>
+    <line x1="56" y1="102" x2="1144" y2="102" stroke="#DDE0F0"/>
+  </g>
+
+  <!-- stage 01 -->
+  <g id="stage-request"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+    <rect x="56" y="124" width="248" height="170" rx="16" fill="#FFFFFF" stroke="#DDE0F0"/>
+    <text x="78" y="158" font-size="18" fill="#A7ABBE"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">01</text>
+    <text x="78" y="194" font-size="24" font-weight="600" fill="#14182B">提需求</text>
+    <text x="78" y="232" font-size="19" fill="#4C5266">说清模块、字段</text>
+    <text x="78" y="260" font-size="19" fill="#4C5266">与页面的交互</text>
+  </g>
+
+  <path d="M310 209 L328 209 M321 202 L328 209 L321 216" fill="none" stroke="#B9BFD6" stroke-width="1.5"/>
+
+  <!-- stage 02 -->
+  <g id="stage-entry"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+    <rect x="336" y="124" width="248" height="170" rx="16" fill="#FFFFFF" stroke="#DDE0F0"/>
+    <text x="358" y="158" font-size="18" fill="#A7ABBE"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">02</text>
+    <text x="358" y="194" font-size="24" font-weight="600" fill="#14182B">读入口</text>
+    <text x="358" y="232" font-size="19" fill="#4C5266"><tspan
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace" font-size="18" fill="#5159D2">SKILL.md</tspan> 定流程</text>
+    <text x="358" y="260" font-size="19" fill="#4C5266">目录注册、测试口径</text>
+  </g>
+
+  <path d="M590 209 L608 209 M601 202 L608 209 L601 216" fill="none" stroke="#B9BFD6" stroke-width="1.5"/>
+
+  <!-- stage 03 -->
+  <g id="stage-reference"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+    <rect x="616" y="124" width="248" height="170" rx="16" fill="#FFFFFF" stroke="#DDE0F0"/>
+    <text x="638" y="158" font-size="18" fill="#A7ABBE"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">03</text>
+    <text x="638" y="194" font-size="24" font-weight="600" fill="#14182B">找对照</text>
+    <text x="638" y="232" font-size="19" fill="#4C5266"><tspan
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace" font-size="18" fill="#5159D2">doc/*</tspan> 取细则</text>
+    <text x="638" y="260" font-size="19" fill="#4C5266"><tspan
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace" font-size="18" fill="#5159D2">sources/</tspan> 找写法</text>
+  </g>
+
+  <path d="M870 209 L888 209 M881 202 L888 209 L881 216" fill="none" stroke="#B9BFD6" stroke-width="1.5"/>
+
+  <!-- stage 04 -->
+  <g id="stage-verify"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+    <rect x="896" y="124" width="248" height="170" rx="16" fill="#FFFFFF" stroke="#DDE0F0"/>
+    <text x="918" y="158" font-size="18" fill="#A7ABBE"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace">04</text>
+    <text x="918" y="194" font-size="24" font-weight="600" fill="#14182B">写与验</text>
+    <text x="918" y="232" font-size="19" fill="#4C5266"><tspan
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace" font-size="18" fill="#5159D2">php -l</tspan> 过语法</text>
+    <text x="918" y="260" font-size="19" fill="#4C5266">再跑受影响模块测试</text>
+  </g>
+
+  <!-- what the last step actually runs -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', 'Noto Sans Mono', monospace"
+     font-size="18" fill="#4C5266">
+    <text x="56" y="352">"$PHP_BIN" -l &lt;file&gt;</text>
+    <circle cx="288" cy="346" r="2" fill="#A7ABBE"/>
+    <text x="312" y="352">"$PHP_BIN" artisan modstart:seed-test --module=X</text>
+  </g>
+</svg>

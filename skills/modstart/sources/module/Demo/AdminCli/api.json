@@ -1,0 +1,670 @@
+{
+    "module": "Demo",
+    "title": "开发示例程序",
+    "apis": [
+        {
+            "key": "demo.grid_tree.index",
+            "title": "开发示例程序 列表",
+            "method": "post",
+            "url": "demo/grid_tree/index",
+            "scope": "demo.read",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridTreeController@index",
+            "params": [
+                {
+                    "name": "page",
+                    "type": "int",
+                    "required": false,
+                    "desc": "页码"
+                },
+                {
+                    "name": "pageSize",
+                    "type": "int",
+                    "required": false,
+                    "desc": "每页数量"
+                },
+                {
+                    "name": "keyword",
+                    "type": "string",
+                    "required": false,
+                    "desc": "关键词"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_tree.add",
+            "title": "开发示例程序 新增",
+            "method": "post",
+            "url": "demo/grid_tree/add",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridTreeController@add",
+            "params": [
+                {
+                    "name": "pid",
+                    "type": "int",
+                    "required": false,
+                    "desc": "pid"
+                },
+                {
+                    "name": "sort",
+                    "type": "int",
+                    "required": false,
+                    "desc": "sort"
+                },
+                {
+                    "name": "title",
+                    "type": "string",
+                    "required": false,
+                    "desc": "title"
+                },
+                {
+                    "name": "cover",
+                    "type": "string",
+                    "required": false,
+                    "desc": "cover"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_tree.edit",
+            "title": "开发示例程序 编辑",
+            "method": "post",
+            "url": "demo/grid_tree/edit",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridTreeController@edit",
+            "params": [
+                {
+                    "name": "id",
+                    "type": "int",
+                    "required": true,
+                    "desc": "记录ID"
+                },
+                {
+                    "name": "pid",
+                    "type": "int",
+                    "required": false,
+                    "desc": "pid"
+                },
+                {
+                    "name": "sort",
+                    "type": "int",
+                    "required": false,
+                    "desc": "sort"
+                },
+                {
+                    "name": "title",
+                    "type": "string",
+                    "required": false,
+                    "desc": "title"
+                },
+                {
+                    "name": "cover",
+                    "type": "string",
+                    "required": false,
+                    "desc": "cover"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_tree.delete",
+            "title": "开发示例程序 删除",
+            "method": "post",
+            "url": "demo/grid_tree/delete",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridTreeController@delete",
+            "params": [
+                {
+                    "name": "ids",
+                    "type": "string",
+                    "required": true,
+                    "desc": "记录ID，多个用逗号分隔"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_tree.sort",
+            "title": "开发示例程序 排序",
+            "method": "post",
+            "url": "demo/grid_tree/sort",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridTreeController@sort",
+            "params": [
+                {
+                    "name": "ids",
+                    "type": "string",
+                    "required": true,
+                    "desc": "记录ID，按目标顺序用逗号分隔"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid.index",
+            "title": "开发示例程序 列表",
+            "method": "post",
+            "url": "demo/grid/index",
+            "scope": "demo.read",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridController@index",
+            "params": [
+                {
+                    "name": "page",
+                    "type": "int",
+                    "required": false,
+                    "desc": "页码"
+                },
+                {
+                    "name": "pageSize",
+                    "type": "int",
+                    "required": false,
+                    "desc": "每页数量"
+                },
+                {
+                    "name": "keyword",
+                    "type": "string",
+                    "required": false,
+                    "desc": "关键词"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid.add",
+            "title": "开发示例程序 新增",
+            "method": "post",
+            "url": "demo/grid/add",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridController@add",
+            "params": [
+                {
+                    "name": "categoryId",
+                    "type": "int",
+                    "required": false,
+                    "desc": "categoryId"
+                },
+                {
+                    "name": "title",
+                    "type": "string",
+                    "required": false,
+                    "desc": "title"
+                },
+                {
+                    "name": "cover",
+                    "type": "string",
+                    "required": false,
+                    "desc": "cover"
+                },
+                {
+                    "name": "summary",
+                    "type": "string",
+                    "required": false,
+                    "desc": "summary"
+                },
+                {
+                    "name": "content",
+                    "type": "string",
+                    "required": false,
+                    "desc": "content"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid.edit",
+            "title": "开发示例程序 编辑",
+            "method": "post",
+            "url": "demo/grid/edit",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridController@edit",
+            "params": [
+                {
+                    "name": "id",
+                    "type": "int",
+                    "required": true,
+                    "desc": "记录ID"
+                },
+                {
+                    "name": "categoryId",
+                    "type": "int",
+                    "required": false,
+                    "desc": "categoryId"
+                },
+                {
+                    "name": "title",
+                    "type": "string",
+                    "required": false,
+                    "desc": "title"
+                },
+                {
+                    "name": "cover",
+                    "type": "string",
+                    "required": false,
+                    "desc": "cover"
+                },
+                {
+                    "name": "summary",
+                    "type": "string",
+                    "required": false,
+                    "desc": "summary"
+                },
+                {
+                    "name": "content",
+                    "type": "string",
+                    "required": false,
+                    "desc": "content"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid.delete",
+            "title": "开发示例程序 删除",
+            "method": "post",
+            "url": "demo/grid/delete",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridController@delete",
+            "params": [
+                {
+                    "name": "ids",
+                    "type": "string",
+                    "required": true,
+                    "desc": "记录ID，多个用逗号分隔"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_operate.index",
+            "title": "开发示例程序 列表",
+            "method": "post",
+            "url": "demo/grid_operate/index",
+            "scope": "demo.read",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridOperateController@index",
+            "params": [
+                {
+                    "name": "page",
+                    "type": "int",
+                    "required": false,
+                    "desc": "页码"
+                },
+                {
+                    "name": "pageSize",
+                    "type": "int",
+                    "required": false,
+                    "desc": "每页数量"
+                },
+                {
+                    "name": "keyword",
+                    "type": "string",
+                    "required": false,
+                    "desc": "关键词"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_operate.add",
+            "title": "开发示例程序 新增",
+            "method": "post",
+            "url": "demo/grid_operate/add",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridOperateController@add",
+            "params": [
+                {
+                    "name": "categoryId",
+                    "type": "int",
+                    "required": false,
+                    "desc": "categoryId"
+                },
+                {
+                    "name": "title",
+                    "type": "string",
+                    "required": false,
+                    "desc": "title"
+                },
+                {
+                    "name": "cover",
+                    "type": "string",
+                    "required": false,
+                    "desc": "cover"
+                },
+                {
+                    "name": "summary",
+                    "type": "string",
+                    "required": false,
+                    "desc": "summary"
+                },
+                {
+                    "name": "content",
+                    "type": "string",
+                    "required": false,
+                    "desc": "content"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_operate.edit",
+            "title": "开发示例程序 编辑",
+            "method": "post",
+            "url": "demo/grid_operate/edit",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridOperateController@edit",
+            "params": [
+                {
+                    "name": "id",
+                    "type": "int",
+                    "required": true,
+                    "desc": "记录ID"
+                },
+                {
+                    "name": "categoryId",
+                    "type": "int",
+                    "required": false,
+                    "desc": "categoryId"
+                },
+                {
+                    "name": "title",
+                    "type": "string",
+                    "required": false,
+                    "desc": "title"
+                },
+                {
+                    "name": "cover",
+                    "type": "string",
+                    "required": false,
+                    "desc": "cover"
+                },
+                {
+                    "name": "summary",
+                    "type": "string",
+                    "required": false,
+                    "desc": "summary"
+                },
+                {
+                    "name": "content",
+                    "type": "string",
+                    "required": false,
+                    "desc": "content"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_operate.delete",
+            "title": "开发示例程序 删除",
+            "method": "post",
+            "url": "demo/grid_operate/delete",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridOperateController@delete",
+            "params": [
+                {
+                    "name": "ids",
+                    "type": "string",
+                    "required": true,
+                    "desc": "记录ID，多个用逗号分隔"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_raw.index",
+            "title": "开发示例程序 列表",
+            "method": "post",
+            "url": "demo/grid_raw/index",
+            "scope": "demo.read",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridRawController@index",
+            "params": [
+                {
+                    "name": "page",
+                    "type": "int",
+                    "required": false,
+                    "desc": "页码"
+                },
+                {
+                    "name": "pageSize",
+                    "type": "int",
+                    "required": false,
+                    "desc": "每页数量"
+                },
+                {
+                    "name": "keyword",
+                    "type": "string",
+                    "required": false,
+                    "desc": "关键词"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_raw.add",
+            "title": "开发示例程序 新增",
+            "method": "post",
+            "url": "demo/grid_raw/add",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridRawController@add",
+            "params": [
+                {
+                    "name": "categoryId",
+                    "type": "int",
+                    "required": false,
+                    "desc": "categoryId"
+                },
+                {
+                    "name": "title",
+                    "type": "string",
+                    "required": false,
+                    "desc": "title"
+                },
+                {
+                    "name": "cover",
+                    "type": "string",
+                    "required": false,
+                    "desc": "cover"
+                },
+                {
+                    "name": "summary",
+                    "type": "string",
+                    "required": false,
+                    "desc": "summary"
+                },
+                {
+                    "name": "content",
+                    "type": "string",
+                    "required": false,
+                    "desc": "content"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_raw.edit",
+            "title": "开发示例程序 编辑",
+            "method": "post",
+            "url": "demo/grid_raw/edit",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridRawController@edit",
+            "params": [
+                {
+                    "name": "id",
+                    "type": "int",
+                    "required": true,
+                    "desc": "记录ID"
+                },
+                {
+                    "name": "categoryId",
+                    "type": "int",
+                    "required": false,
+                    "desc": "categoryId"
+                },
+                {
+                    "name": "title",
+                    "type": "string",
+                    "required": false,
+                    "desc": "title"
+                },
+                {
+                    "name": "cover",
+                    "type": "string",
+                    "required": false,
+                    "desc": "cover"
+                },
+                {
+                    "name": "summary",
+                    "type": "string",
+                    "required": false,
+                    "desc": "summary"
+                },
+                {
+                    "name": "content",
+                    "type": "string",
+                    "required": false,
+                    "desc": "content"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_raw.delete",
+            "title": "开发示例程序 删除",
+            "method": "post",
+            "url": "demo/grid_raw/delete",
+            "scope": "demo.write",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridRawController@delete",
+            "params": [
+                {
+                    "name": "ids",
+                    "type": "string",
+                    "required": true,
+                    "desc": "记录ID，多个用逗号分隔"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_multi.index",
+            "title": "开发示例程序 列表",
+            "method": "post",
+            "url": "demo/grid_multi/index",
+            "scope": "demo.read",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridMultiController@index",
+            "params": [
+                {
+                    "name": "page",
+                    "type": "int",
+                    "required": false,
+                    "desc": "页码"
+                },
+                {
+                    "name": "pageSize",
+                    "type": "int",
+                    "required": false,
+                    "desc": "每页数量"
+                },
+                {
+                    "name": "keyword",
+                    "type": "string",
+                    "required": false,
+                    "desc": "关键词"
+                }
+            ]
+        },
+        {
+            "key": "demo.grid_custom_item.index",
+            "title": "开发示例程序 列表",
+            "method": "post",
+            "url": "demo/grid_custom_item/index",
+            "scope": "demo.read",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\GridCustomItemController@index",
+            "params": [
+                {
+                    "name": "page",
+                    "type": "int",
+                    "required": false,
+                    "desc": "页码"
+                },
+                {
+                    "name": "pageSize",
+                    "type": "int",
+                    "required": false,
+                    "desc": "每页数量"
+                },
+                {
+                    "name": "keyword",
+                    "type": "string",
+                    "required": false,
+                    "desc": "关键词"
+                }
+            ]
+        },
+        {
+            "key": "demo.form_field.index",
+            "title": "开发示例程序 列表",
+            "method": "post",
+            "url": "demo/form_field/index",
+            "scope": "demo.read",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\FormFieldController@index",
+            "params": [
+                {
+                    "name": "page",
+                    "type": "int",
+                    "required": false,
+                    "desc": "页码"
+                },
+                {
+                    "name": "pageSize",
+                    "type": "int",
+                    "required": false,
+                    "desc": "每页数量"
+                },
+                {
+                    "name": "keyword",
+                    "type": "string",
+                    "required": false,
+                    "desc": "关键词"
+                }
+            ]
+        },
+        {
+            "key": "demo.app_test_job.index",
+            "title": "开发示例程序 列表",
+            "method": "post",
+            "url": "demo/app_test_job/index",
+            "scope": "demo.read",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\AppTestJobController@index",
+            "params": [
+                {
+                    "name": "page",
+                    "type": "int",
+                    "required": false,
+                    "desc": "页码"
+                },
+                {
+                    "name": "pageSize",
+                    "type": "int",
+                    "required": false,
+                    "desc": "每页数量"
+                },
+                {
+                    "name": "keyword",
+                    "type": "string",
+                    "required": false,
+                    "desc": "关键词"
+                }
+            ]
+        },
+        {
+            "key": "demo.app_test_other.index",
+            "title": "开发示例程序 列表",
+            "method": "post",
+            "url": "demo/app_test_other/index",
+            "scope": "demo.read",
+            "permission": "\\Module\\Demo\\Admin\\Controller\\AppTestOtherController@index",
+            "params": [
+                {
+                    "name": "page",
+                    "type": "int",
+                    "required": false,
+                    "desc": "页码"
+                },
+                {
+                    "name": "pageSize",
+                    "type": "int",
+                    "required": false,
+                    "desc": "每页数量"
+                },
+                {
+                    "name": "keyword",
+                    "type": "string",
+                    "required": false,
+                    "desc": "关键词"
+                }
+            ]
+        }
+    ]
+}
